@@ -1,2 +1,19 @@
-# skillmate-pm-simulation
-SkillMate: project management simulation (Charter, WBS, meeting minutes, lessons learned) and clickable mobile app prototype.
+# SkillMate – Project Management Simulation
+
+Project management simulation (Charter, WBS, meeting minutes, lessons learned) and clickable mobile app prototype for **SkillMate**, a free, reciprocal skill-sharing app concept.
+
+## Proje Hakkında
+SkillMate, Proje Yönetimi dersi kapsamında 3 kişilik ekiple yürütülen bir proje yönetimi simülasyonudur. Kullanıcıların bildikleri becerileri paylaşıp yeni beceriler öğrenebildiği, karşılıklı ve ücretsiz bir mobil uygulama konseptidir. Çalışma konsept ve prototip düzeyindedir; gerçek bir uygulama geliştirilmemiş veya yayımlanmamıştır.
+
+## Ekip
+- **Rükna Kavraş** – Proje Yöneticisi ve Koordinasyon
+- **Ayşe Gürel** – İş Analizi ve Gereksinim Yönetimi
+- **Dilara Demir** – Tasarım, Prototip ve Test / Kalite
+
+## İçerik
+- [Final Sunumu](SkillMate_Proje_Yonetimi_Final_Sunumu.pdf)
+- [Tıklanabilir Prototip](https://aysegureell.github.io/skillmate-pm-simulation/SkillMate_Tiklanabilir_Prototip.html)
+- [Project Charter](project_charter/)
+- [WBS](wbs/)
+- [Lessons Learned](lessons_learned/)
+- [Toplantı Tutanakları (Week 1 – Week 2)](week1-week2_toplant%C4%B1_tutana%C4%9F%C4%B1/)
